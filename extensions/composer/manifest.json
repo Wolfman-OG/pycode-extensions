@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "composer",
+  "name": "Composer",
+  "version": "1.0.0",
+  "category": "Tools",
+  "publisher": "Wolfman-OG",
+  "description": "Composer, the PHP package manager.",
+  "dependencies": [
+    "php"
+  ],
+  "size": {
+    "download_mb": 3,
+    "disk_mb": 5
+  },
+  "detect": {
+    "files": [
+      "composer.json"
+    ]
+  },
+  "toolchain": {
+    "check": {
+      "all": "composer --version"
+    },
+    "install": {
+      "linux": {
+        "apt": [
+          "composer"
+        ],
+        "dnf": [
+          "composer"
+        ]
+      },
+      "macos": {
+        "brew": [
+          "composer"
+        ]
+      }
+    },
+    "manual_url": "https://getcomposer.org/download/"
+  }
+}

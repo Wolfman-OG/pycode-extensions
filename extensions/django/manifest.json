@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "django",
+  "name": "Django",
+  "version": "1.0.0",
+  "category": "Frameworks",
+  "publisher": "Wolfman-OG",
+  "description": "Django web framework for Python. Installed per project in a virtual environment.",
+  "dependencies": [
+    "python"
+  ],
+  "size": {
+    "download_mb": 0,
+    "disk_mb": 1
+  },
+  "detect": {
+    "files": [
+      "manage.py"
+    ],
+    "contains": {
+      "requirements.txt": [
+        "django"
+      ],
+      "pyproject.toml": [
+        "django"
+      ]
+    }
+  }
+}

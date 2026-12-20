@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "nodejs",
+  "name": "Node.js",
+  "version": "1.0.0",
+  "category": "Runtimes",
+  "publisher": "Wolfman-OG",
+  "description": "The Node.js JavaScript runtime with npm.",
+  "dependencies": [],
+  "size": {
+    "download_mb": 30,
+    "disk_mb": 110
+  },
+  "detect": {
+    "files": [
+      "package.json"
+    ]
+  },
+  "toolchain": {
+    "check": {
+      "all": "node --version"
+    },
+    "install": {
+      "linux": {
+        "apt": [
+          "nodejs",
+          "npm"
+        ],
+        "dnf": [
+          "nodejs",
+          "npm"
+        ]
+      },
+      "windows": {
+        "winget": [
+          "OpenJS.NodeJS.LTS"
+        ]
+      },
+      "macos": {
+        "brew": [
+          "node"
+        ]
+      }
+    },
+    "manual_url": "https://nodejs.org/en/download"
+  }
+}

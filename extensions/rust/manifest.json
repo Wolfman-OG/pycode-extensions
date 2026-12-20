@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "rust",
+  "name": "Rust",
+  "version": "1.0.0",
+  "category": "Languages",
+  "publisher": "Wolfman-OG",
+  "description": "Rust language support with rustc and Cargo.",
+  "dependencies": [],
+  "size": {
+    "download_mb": 250,
+    "disk_mb": 900
+  },
+  "language": {
+    "provides": [
+      "rust"
+    ],
+    "monaco": "rust",
+    "file_types": [
+      ".rs"
+    ]
+  },
+  "detect": {
+    "files": [
+      "Cargo.toml"
+    ],
+    "file_types": [
+      ".rs"
+    ]
+  },
+  "toolchain": {
+    "check": {
+      "all": "cargo --version"
+    },
+    "install": {
+      "linux": {
+        "apt": [
+          "rustc",
+          "cargo"
+        ],
+        "dnf": [
+          "rust",
+          "cargo"
+        ]
+      },
+      "windows": {
+        "winget": [
+          "Rustlang.Rustup"
+        ]
+      },
+      "macos": {
+        "brew": [
+          "rust"
+        ]
+      }
+    },
+    "manual_url": "https://www.rust-lang.org/tools/install"
+  }
+}

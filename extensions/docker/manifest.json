@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "docker",
+  "name": "Docker",
+  "version": "1.0.0",
+  "category": "Tools",
+  "publisher": "Wolfman-OG",
+  "description": "Docker containers. Installs Docker Engine on Linux and Docker Desktop on Windows and macOS.",
+  "dependencies": [],
+  "size": {
+    "download_mb": 500,
+    "disk_mb": 2000
+  },
+  "detect": {
+    "files": [
+      "Dockerfile",
+      "docker-compose.yml",
+      "compose.yaml",
+      "compose.yml"
+    ]
+  },
+  "toolchain": {
+    "check": {
+      "all": "docker --version"
+    },
+    "install": {
+      "linux": {
+        "apt": [
+          "docker.io"
+        ],
+        "dnf": [
+          "moby-engine"
+        ]
+      },
+      "windows": {
+        "winget": [
+          "Docker.DockerDesktop"
+        ]
+      },
+      "macos": {
+        "brew_cask": [
+          "docker"
+        ]
+      }
+    },
+    "manual_url": "https://docs.docker.com/get-docker/"
+  }
+}

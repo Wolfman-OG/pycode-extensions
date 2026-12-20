@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "spring-boot",
+  "name": "Spring Boot",
+  "version": "1.0.0",
+  "category": "Frameworks",
+  "publisher": "Wolfman-OG",
+  "description": "Spring Boot for Java. Dependencies are handled per project by Maven or Gradle.",
+  "dependencies": [
+    "java",
+    "jdk"
+  ],
+  "size": {
+    "download_mb": 0,
+    "disk_mb": 1
+  },
+  "detect": {
+    "contains": {
+      "pom.xml": [
+        "spring-boot"
+      ],
+      "build.gradle": [
+        "spring-boot"
+      ],
+      "build.gradle.kts": [
+        "spring-boot"
+      ]
+    }
+  }
+}

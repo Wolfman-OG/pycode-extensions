@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "php",
+  "name": "PHP",
+  "version": "1.0.0",
+  "category": "Languages",
+  "publisher": "Wolfman-OG",
+  "description": "PHP support with the PHP command-line interpreter.",
+  "dependencies": [],
+  "size": {
+    "download_mb": 25,
+    "disk_mb": 90
+  },
+  "language": {
+    "provides": [
+      "php"
+    ],
+    "monaco": "php",
+    "file_types": [
+      ".php"
+    ]
+  },
+  "detect": {
+    "files": [
+      "composer.json"
+    ],
+    "file_types": [
+      ".php"
+    ]
+  },
+  "toolchain": {
+    "check": {
+      "all": "php --version"
+    },
+    "install": {
+      "linux": {
+        "apt": [
+          "php-cli"
+        ],
+        "dnf": [
+          "php-cli"
+        ]
+      },
+      "windows": {
+        "winget": [
+          "PHP.PHP.8.3"
+        ]
+      },
+      "macos": {
+        "brew": [
+          "php"
+        ]
+      }
+    },
+    "manual_url": "https://www.php.net/downloads"
+  }
+}

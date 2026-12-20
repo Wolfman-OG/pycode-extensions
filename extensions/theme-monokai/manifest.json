@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "theme-monokai",
+  "name": "Monokai",
+  "version": "1.0.0",
+  "category": "Themes",
+  "publisher": "Wolfman-OG",
+  "description": "The classic Monokai dark colour theme.",
+  "dependencies": [],
+  "size": {
+    "download_mb": 0,
+    "disk_mb": 0
+  },
+  "theme": {
+    "base": "dark",
+    "qt": {
+      "window": "#272822",
+      "base": "#272822",
+      "alt": "#3e3d32",
+      "text": "#f8f8f2",
+      "muted": "#90908a",
+      "button": "#3e3d32",
+      "highlight": "#49483e",
+      "border": "#3e3d32",
+      "activity": "#1e1f1c",
+      "tab": "#34352f",
+      "tab_active": "#272822"
+    },
+    "monaco": {
+      "base": "vs-dark",
+      "inherit": true,
+      "rules": [
+        {
+          "token": "comment",
+          "foreground": "75715e",
+          "fontStyle": "italic"
+        },
+        {
+          "token": "keyword",
+          "foreground": "f92672"
+        },
+        {
+          "token": "string",
+          "foreground": "e6db74"
+        },
+        {
+          "token": "number",
+          "foreground": "ae81ff"
+        },
+        {
+          "token": "type",
+          "foreground": "66d9ef",
+          "fontStyle": "italic"
+        },
+        {
+          "token": "type.identifier",
+          "foreground": "a6e22e"
+        },
+        {
+          "token": "variable.predefined",
+          "foreground": "fd971f"
+        }
+      ],
+      "colors": {
+        "editor.background": "#272822",
+        "editor.foreground": "#f8f8f2",
+        "editor.lineHighlightBackground": "#3e3d32",
+        "editor.selectionBackground": "#49483e",
+        "editorCursor.foreground": "#f8f8f0",
+        "editorLineNumber.foreground": "#90908a"
+      }
+    }
+  }
+}

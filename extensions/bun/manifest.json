@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "bun",
+  "name": "Bun",
+  "version": "1.0.0",
+  "category": "Runtimes",
+  "publisher": "Wolfman-OG",
+  "description": "Bun: a fast JavaScript runtime that can compile apps into single executables for other operating systems.",
+  "dependencies": [],
+  "size": {
+    "download_mb": 40,
+    "disk_mb": 100
+  },
+  "detect": {
+    "files": [
+      "bun.lockb",
+      "bun.lock",
+      "bunfig.toml"
+    ]
+  },
+  "toolchain": {
+    "check": {
+      "all": "bun --version"
+    },
+    "install": {
+      "linux": {
+        "script": "curl -fsSL https://bun.sh/install | bash"
+      },
+      "windows": {
+        "winget": [
+          "Oven-sh.Bun"
+        ]
+      },
+      "macos": {
+        "brew": [
+          "oven-sh/bun/bun"
+        ]
+      }
+    },
+    "manual_url": "https://bun.sh/"
+  }
+}

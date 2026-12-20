@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "python",
+  "name": "Python",
+  "version": "1.0.0",
+  "category": "Languages",
+  "publisher": "Wolfman-OG",
+  "description": "Python language support: syntax colouring, project templates and the Python interpreter. Build & Run arrives in Phase 3.",
+  "dependencies": [],
+  "size": {
+    "download_mb": 30,
+    "disk_mb": 120
+  },
+  "language": {
+    "provides": [
+      "python"
+    ],
+    "monaco": "python",
+    "file_types": [
+      ".py",
+      ".pyw"
+    ]
+  },
+  "detect": {
+    "files": [
+      "requirements.txt",
+      "pyproject.toml",
+      "setup.py",
+      "Pipfile"
+    ],
+    "file_types": [
+      ".py"
+    ]
+  },
+  "toolchain": {
+    "check": {
+      "all": "python3 --version",
+      "windows": "python --version"
+    },
+    "install": {
+      "linux": {
+        "apt": [
+          "python3",
+          "python3-pip",
+          "python3-venv"
+        ],
+        "dnf": [
+          "python3",
+          "python3-pip"
+        ]
+      },
+      "windows": {
+        "winget": [
+          "Python.Python.3.12"
+        ]
+      },
+      "macos": {
+        "brew": [
+          "python"
+        ]
+      }
+    },
+    "manual_url": "https://www.python.org/downloads/"
+  }
+}

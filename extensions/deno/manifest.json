@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "deno",
+  "name": "Deno",
+  "version": "1.0.0",
+  "category": "Runtimes",
+  "publisher": "Wolfman-OG",
+  "description": "Deno: a secure JavaScript/TypeScript runtime with built-in tooling.",
+  "dependencies": [],
+  "size": {
+    "download_mb": 40,
+    "disk_mb": 110
+  },
+  "detect": {
+    "files": [
+      "deno.json",
+      "deno.jsonc"
+    ]
+  },
+  "toolchain": {
+    "check": {
+      "all": "deno --version"
+    },
+    "install": {
+      "linux": {
+        "script": "curl -fsSL https://deno.land/install.sh | sh"
+      },
+      "windows": {
+        "winget": [
+          "DenoLand.Deno"
+        ]
+      },
+      "macos": {
+        "brew": [
+          "deno"
+        ]
+      }
+    },
+    "manual_url": "https://deno.com/"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "flask",
+  "name": "Flask",
+  "version": "1.0.0",
+  "category": "Frameworks",
+  "publisher": "Wolfman-OG",
+  "description": "Flask web framework for Python. Installed per project in a virtual environment.",
+  "dependencies": [
+    "python"
+  ],
+  "size": {
+    "download_mb": 0,
+    "disk_mb": 1
+  },
+  "detect": {
+    "contains": {
+      "requirements.txt": [
+        "flask"
+      ],
+      "pyproject.toml": [
+        "flask"
+      ]
+    }
+  }
+}

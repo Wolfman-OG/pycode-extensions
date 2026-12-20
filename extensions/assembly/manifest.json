@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "assembly",
+  "name": "Assembly (NASM)",
+  "version": "1.0.0",
+  "category": "Languages",
+  "publisher": "Wolfman-OG",
+  "description": "x86-64 assembly with the NASM assembler. Each OS needs its own source; PyCode provides templates per target.",
+  "dependencies": [],
+  "size": {
+    "download_mb": 5,
+    "disk_mb": 15
+  },
+  "language": {
+    "provides": [
+      "assembly"
+    ],
+    "monaco": "nasm",
+    "file_types": [
+      ".asm",
+      ".s",
+      ".nasm"
+    ]
+  },
+  "detect": {
+    "file_types": [
+      ".asm",
+      ".nasm"
+    ]
+  },
+  "toolchain": {
+    "check": {
+      "all": "nasm -v"
+    },
+    "install": {
+      "linux": {
+        "apt": [
+          "nasm",
+          "binutils"
+        ],
+        "dnf": [
+          "nasm",
+          "binutils"
+        ]
+      },
+      "windows": {
+        "winget": [
+          "NASM.NASM"
+        ]
+      },
+      "macos": {
+        "brew": [
+          "nasm"
+        ]
+      }
+    },
+    "manual_url": "https://www.nasm.us/"
+  }
+}

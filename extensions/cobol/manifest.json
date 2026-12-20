@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "cobol",
+  "name": "COBOL",
+  "version": "1.0.0",
+  "category": "Languages",
+  "publisher": "Wolfman-OG",
+  "description": "COBOL support with the GnuCOBOL compiler.",
+  "dependencies": [],
+  "size": {
+    "download_mb": 10,
+    "disk_mb": 40
+  },
+  "language": {
+    "provides": [
+      "cobol"
+    ],
+    "monaco": "cobol",
+    "file_types": [
+      ".cob",
+      ".cbl",
+      ".cpy"
+    ]
+  },
+  "detect": {
+    "file_types": [
+      ".cob",
+      ".cbl"
+    ]
+  },
+  "toolchain": {
+    "check": {
+      "all": "cobc --version"
+    },
+    "install": {
+      "linux": {
+        "apt": [
+          "gnucobol"
+        ],
+        "dnf": [
+          "gnucobol"
+        ]
+      },
+      "macos": {
+        "brew": [
+          "gnucobol"
+        ]
+      }
+    },
+    "manual_url": "https://gnucobol.sourceforge.io/"
+  }
+}

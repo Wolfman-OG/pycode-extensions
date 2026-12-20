@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "laravel",
+  "name": "Laravel",
+  "version": "1.0.0",
+  "category": "Frameworks",
+  "publisher": "Wolfman-OG",
+  "description": "Laravel PHP framework. Uses Composer for packages.",
+  "dependencies": [
+    "php",
+    "composer"
+  ],
+  "size": {
+    "download_mb": 0,
+    "disk_mb": 1
+  },
+  "detect": {
+    "files": [
+      "artisan"
+    ],
+    "contains": {
+      "composer.json": [
+        "laravel/framework"
+      ]
+    }
+  }
+}

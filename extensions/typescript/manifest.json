@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "typescript",
+  "name": "TypeScript",
+  "version": "1.0.0",
+  "category": "Languages",
+  "publisher": "Wolfman-OG",
+  "description": "TypeScript support. Uses the TypeScript compiler from npm.",
+  "dependencies": [
+    "nodejs"
+  ],
+  "size": {
+    "download_mb": 25,
+    "disk_mb": 80
+  },
+  "language": {
+    "provides": [
+      "typescript"
+    ],
+    "monaco": "typescript",
+    "file_types": [
+      ".ts",
+      ".tsx"
+    ]
+  },
+  "detect": {
+    "files": [
+      "tsconfig.json"
+    ],
+    "file_types": [
+      ".ts",
+      ".tsx"
+    ]
+  },
+  "toolchain": {
+    "check": {
+      "all": "tsc --version",
+      "windows": "tsc.cmd --version"
+    },
+    "install": {
+      "linux": {
+        "script": "npm install -g typescript --prefix \"$HOME/.local\""
+      },
+      "windows": {
+        "script": "npm install -g typescript"
+      },
+      "macos": {
+        "script": "npm install -g typescript"
+      }
+    },
+    "manual_url": "https://www.typescriptlang.org/download"
+  }
+}

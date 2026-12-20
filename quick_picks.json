@@ -1,0 +1,36 @@
+{
+  "Web Developer": [
+    "javascript",
+    "nodejs",
+    "typescript",
+    "react",
+    "vue",
+    "php",
+    "composer",
+    "laravel"
+  ],
+  "Desktop / Systems": [
+    "python",
+    "c-cpp",
+    "cmake",
+    "csharp",
+    "dotnet",
+    "java",
+    "jdk"
+  ],
+  "Full Stack": [
+    "python",
+    "django",
+    "javascript",
+    "nodejs",
+    "react",
+    "php",
+    "laravel",
+    "docker"
+  ],
+  "Low-level & Legacy": [
+    "c-cpp",
+    "assembly",
+    "cobol"
+  ]
+}

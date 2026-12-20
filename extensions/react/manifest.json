@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "react",
+  "name": "React",
+  "version": "1.0.0",
+  "category": "Frameworks",
+  "publisher": "Wolfman-OG",
+  "description": "React web apps. Packages are installed per project with npm, so nothing system-wide is needed.",
+  "dependencies": [
+    "javascript",
+    "nodejs"
+  ],
+  "size": {
+    "download_mb": 0,
+    "disk_mb": 1
+  },
+  "detect": {
+    "contains": {
+      "package.json": [
+        "\"react\""
+      ]
+    }
+  }
+}

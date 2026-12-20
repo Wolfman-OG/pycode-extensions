@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "vue",
+  "name": "Vue",
+  "version": "1.0.0",
+  "category": "Frameworks",
+  "publisher": "Wolfman-OG",
+  "description": "Vue.js web apps. Packages are installed per project with npm.",
+  "dependencies": [
+    "javascript",
+    "nodejs"
+  ],
+  "size": {
+    "download_mb": 0,
+    "disk_mb": 1
+  },
+  "detect": {
+    "file_types": [
+      ".vue"
+    ],
+    "contains": {
+      "package.json": [
+        "\"vue\""
+      ]
+    }
+  }
+}

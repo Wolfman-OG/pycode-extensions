@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "go",
+  "name": "Go",
+  "version": "1.0.0",
+  "category": "Languages",
+  "publisher": "Wolfman-OG",
+  "description": "Go language support with the Go toolchain.",
+  "dependencies": [],
+  "size": {
+    "download_mb": 70,
+    "disk_mb": 250
+  },
+  "language": {
+    "provides": [
+      "go"
+    ],
+    "monaco": "go",
+    "file_types": [
+      ".go"
+    ]
+  },
+  "detect": {
+    "files": [
+      "go.mod"
+    ],
+    "file_types": [
+      ".go"
+    ]
+  },
+  "toolchain": {
+    "check": {
+      "all": "go version"
+    },
+    "install": {
+      "linux": {
+        "apt": [
+          "golang-go"
+        ],
+        "dnf": [
+          "golang"
+        ]
+      },
+      "windows": {
+        "winget": [
+          "GoLang.Go"
+        ]
+      },
+      "macos": {
+        "brew": [
+          "go"
+        ]
+      }
+    },
+    "manual_url": "https://go.dev/dl/"
+  }
+}

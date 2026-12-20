@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "cmake",
+  "name": "CMake",
+  "version": "1.0.0",
+  "category": "Tools",
+  "publisher": "Wolfman-OG",
+  "description": "CMake build system generator for C and C++ projects.",
+  "dependencies": [],
+  "size": {
+    "download_mb": 15,
+    "disk_mb": 60
+  },
+  "detect": {
+    "files": [
+      "CMakeLists.txt"
+    ]
+  },
+  "toolchain": {
+    "check": {
+      "all": "cmake --version"
+    },
+    "install": {
+      "linux": {
+        "apt": [
+          "cmake"
+        ],
+        "dnf": [
+          "cmake"
+        ]
+      },
+      "windows": {
+        "winget": [
+          "Kitware.CMake"
+        ]
+      },
+      "macos": {
+        "brew": [
+          "cmake"
+        ]
+      }
+    },
+    "manual_url": "https://cmake.org/download/"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "c-cpp",
+  "name": "C / C++",
+  "version": "1.0.0",
+  "category": "Languages",
+  "publisher": "Wolfman-OG",
+  "description": "C and C++ support with the GCC compiler and gdb debugger (MinGW-w64 on Windows, Xcode tools on macOS).",
+  "dependencies": [],
+  "size": {
+    "download_mb": 150,
+    "disk_mb": 600
+  },
+  "language": {
+    "provides": [
+      "c",
+      "cpp"
+    ],
+    "monaco": "cpp",
+    "file_types": [
+      ".c",
+      ".h",
+      ".cpp",
+      ".cc",
+      ".cxx",
+      ".hpp",
+      ".hh",
+      ".hxx"
+    ]
+  },
+  "detect": {
+    "files": [
+      "CMakeLists.txt",
+      "Makefile",
+      "meson.build"
+    ],
+    "file_types": [
+      ".c",
+      ".cpp",
+      ".cc",
+      ".cxx"
+    ]
+  },
+  "toolchain": {
+    "check": {
+      "all": "g++ --version"
+    },
+    "install": {
+      "linux": {
+        "apt": [
+          "build-essential",
+          "gdb"
+        ],
+        "dnf": [
+          "gcc",
+          "gcc-c++",
+          "gdb",
+          "make"
+        ]
+      },
+      "windows": {
+        "winget": [
+          "BrechtSanders.WinLibs.POSIX.UCRT"
+        ]
+      },
+      "macos": {
+        "script": "xcode-select --install"
+      }
+    },
+    "manual_url": "https://www.mingw-w64.org/downloads/"
+  }
+}

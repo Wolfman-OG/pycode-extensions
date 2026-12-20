@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "theme-solarized-light",
+  "name": "Solarized Light",
+  "version": "1.0.0",
+  "category": "Themes",
+  "publisher": "Wolfman-OG",
+  "description": "Solarized Light: a soft, low-contrast light theme.",
+  "dependencies": [],
+  "size": {
+    "download_mb": 0,
+    "disk_mb": 0
+  },
+  "theme": {
+    "base": "light",
+    "qt": {
+      "window": "#eee8d5",
+      "base": "#fdf6e3",
+      "alt": "#eee8d5",
+      "text": "#586e75",
+      "muted": "#93a1a1",
+      "button": "#eee8d5",
+      "highlight": "#e4ddc8",
+      "border": "#d3cbb7",
+      "activity": "#073642",
+      "tab": "#eee8d5",
+      "tab_active": "#fdf6e3"
+    },
+    "monaco": {
+      "base": "vs",
+      "inherit": true,
+      "rules": [
+        {
+          "token": "comment",
+          "foreground": "93a1a1",
+          "fontStyle": "italic"
+        },
+        {
+          "token": "keyword",
+          "foreground": "859900"
+        },
+        {
+          "token": "string",
+          "foreground": "2aa198"
+        },
+        {
+          "token": "number",
+          "foreground": "d33682"
+        },
+        {
+          "token": "type",
+          "foreground": "b58900"
+        }
+      ],
+      "colors": {
+        "editor.background": "#fdf6e3",
+        "editor.foreground": "#657b83",
+        "editor.lineHighlightBackground": "#eee8d5",
+        "editor.selectionBackground": "#e4ddc8",
+        "editorLineNumber.foreground": "#93a1a1"
+      }
+    }
+  }
+}

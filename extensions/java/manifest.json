@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "java",
+  "name": "Java",
+  "version": "1.0.0",
+  "category": "Languages",
+  "publisher": "Wolfman-OG",
+  "description": "Java support using the OpenJDK (Temurin) development kit.",
+  "dependencies": [
+    "jdk"
+  ],
+  "size": {
+    "download_mb": 1,
+    "disk_mb": 5
+  },
+  "language": {
+    "provides": [
+      "java"
+    ],
+    "monaco": "java",
+    "file_types": [
+      ".java"
+    ]
+  },
+  "detect": {
+    "files": [
+      "pom.xml",
+      "build.gradle",
+      "build.gradle.kts"
+    ],
+    "file_types": [
+      ".java"
+    ]
+  }
+}

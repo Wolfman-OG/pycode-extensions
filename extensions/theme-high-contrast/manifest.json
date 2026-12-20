@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "theme-high-contrast",
+  "name": "High Contrast Dark",
+  "version": "1.0.0",
+  "category": "Themes",
+  "publisher": "Wolfman-OG",
+  "description": "A high-contrast black theme for maximum readability.",
+  "dependencies": [],
+  "size": {
+    "download_mb": 0,
+    "disk_mb": 0
+  },
+  "theme": {
+    "base": "dark",
+    "qt": {
+      "window": "#000000",
+      "base": "#000000",
+      "alt": "#0b0b0b",
+      "text": "#ffffff",
+      "muted": "#c8c8c8",
+      "button": "#1a1a1a",
+      "highlight": "#0f4a85",
+      "border": "#6fc3df",
+      "activity": "#000000",
+      "tab": "#000000",
+      "tab_active": "#000000"
+    },
+    "monaco": {
+      "base": "hc-black",
+      "inherit": true,
+      "rules": [],
+      "colors": {}
+    }
+  }
+}

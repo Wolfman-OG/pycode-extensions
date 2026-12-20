@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "javascript",
+  "name": "JavaScript",
+  "version": "1.0.0",
+  "category": "Languages",
+  "publisher": "Wolfman-OG",
+  "description": "JavaScript support with full smart suggestions. Runs on Node.js.",
+  "dependencies": [
+    "nodejs"
+  ],
+  "size": {
+    "download_mb": 1,
+    "disk_mb": 5
+  },
+  "language": {
+    "provides": [
+      "javascript"
+    ],
+    "monaco": "javascript",
+    "file_types": [
+      ".js",
+      ".mjs",
+      ".cjs"
+    ]
+  },
+  "detect": {
+    "file_types": [
+      ".js",
+      ".mjs",
+      ".cjs"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "jdk",
+  "name": "Java JDK 21",
+  "version": "1.0.0",
+  "category": "Runtimes",
+  "publisher": "Wolfman-OG",
+  "description": "OpenJDK 21 (Eclipse Temurin on Windows and macOS), needed for Java projects.",
+  "dependencies": [],
+  "size": {
+    "download_mb": 190,
+    "disk_mb": 330
+  },
+  "toolchain": {
+    "check": {
+      "all": "javac -version"
+    },
+    "install": {
+      "linux": {
+        "apt": [
+          "openjdk-21-jdk"
+        ],
+        "dnf": [
+          "java-21-openjdk-devel"
+        ]
+      },
+      "windows": {
+        "winget": [
+          "EclipseAdoptium.Temurin.21.JDK"
+        ]
+      },
+      "macos": {
+        "brew": [
+          "openjdk@21"
+        ]
+      }
+    },
+    "manual_url": "https://adoptium.net/"
+  }
+}

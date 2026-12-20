@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "csharp",
+  "name": "C#",
+  "version": "1.0.0",
+  "category": "Languages",
+  "publisher": "Wolfman-OG",
+  "description": "C# support using the .NET SDK. GUI apps use Avalonia so they run on Windows, Linux and macOS.",
+  "dependencies": [
+    "dotnet"
+  ],
+  "size": {
+    "download_mb": 1,
+    "disk_mb": 5
+  },
+  "language": {
+    "provides": [
+      "csharp"
+    ],
+    "monaco": "csharp",
+    "file_types": [
+      ".cs",
+      ".csx"
+    ]
+  },
+  "detect": {
+    "file_types": [
+      ".cs",
+      ".csproj",
+      ".sln"
+    ]
+  }
+}

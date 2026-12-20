@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "dotnet",
+  "name": ".NET SDK",
+  "version": "1.0.0",
+  "category": "Runtimes",
+  "publisher": "Wolfman-OG",
+  "description": "The .NET 8 SDK, needed for C# projects.",
+  "dependencies": [],
+  "size": {
+    "download_mb": 200,
+    "disk_mb": 800
+  },
+  "detect": {
+    "file_types": [
+      ".csproj",
+      ".sln",
+      ".fsproj"
+    ]
+  },
+  "toolchain": {
+    "check": {
+      "all": "dotnet --version"
+    },
+    "install": {
+      "linux": {
+        "apt": [
+          "dotnet-sdk-8.0"
+        ],
+        "dnf": [
+          "dotnet-sdk-8.0"
+        ]
+      },
+      "windows": {
+        "winget": [
+          "Microsoft.DotNet.SDK.8"
+        ]
+      },
+      "macos": {
+        "brew_cask": [
+          "dotnet-sdk"
+        ]
+      }
+    },
+    "manual_url": "https://dotnet.microsoft.com/download"
+  }
+}
